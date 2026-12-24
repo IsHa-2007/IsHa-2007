@@ -1,5 +1,5 @@
 # 💫 About Me:
-🌱 Hey, I'm Isha  <br>💻 BCA student | learning to turn ideas into code  <br>📚 Currently learning: Git, GitHub & Web Development  <br>🤝 Looking for help with: guidance & real-world projects  <br>💬 Ask me about: my learning journey as a beginner  <br>✨ Fun fact: I love starting things from scratch
+🌱 Hey, I'm Isha  <br>💻 BCA student | learning to turn ideas into code  <br>📚 Currently learning: Git, GitHub & Web Development  <br>🤝 Looking for help with: guidance & real-world projects  <br>💬 Ask me about: my learning journey as a beginner  <br>✨ Fun fact: I love doing things from scratch
 
 
 ## 🌐 Socials:
